@@ -1,0 +1,25 @@
+{
+  "pm_sensor": {
+    "type": "PMS5003",
+    "device_path": "/dev/ttyUSB0",
+    "baud_rate": 9600
+  },
+  "env_sensor": {
+    "type": "BME680",
+    "device_path": "/dev/i2c-1",
+    "i2c_address": "0x76"
+  },
+  "reading_interval_seconds": 30,
+  "log_directory": "data",
+  "aqi_standard": "EPA",
+  "alerts": {
+    "enabled": true,
+    "aqi_threshold": 100,
+    "pm25_threshold": 35.4,
+    "pm10_threshold": 154.0
+  },
+  "export": {
+    "format": "csv",
+    "retention_days": 30
+  }
+}
